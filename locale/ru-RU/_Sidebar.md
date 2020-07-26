@@ -13,4 +13,4 @@
 ## Расширенная настройка
 * **[JSON-форматирование](https://github.com/Brikster/Chatty/wiki/JSON-форматирование)**
 * **[Замены (replacements)](https://github.com/Brikster/Chatty/wiki/Замены-replacements)**
-* **[Модерирование](https://github.com/Brikster/Chatty/wiki/Модерирование)**
+* **[Методы модерации](https://github.com/Brikster/Chatty/wiki/Методы_модерации)**
