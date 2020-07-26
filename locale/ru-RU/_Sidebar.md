@@ -8,3 +8,9 @@
 ## Введение
 * **[Скачивание и установка](https://github.com/Brikster/Chatty/wiki/Скачивание-и-установка)**
 * **[Базовая настройка](https://github.com/Brikster/Chatty/wiki/Базовая-настройка)**
+
+
+## Расширенная настройка
+* **[JSON-форматирование](https://github.com/Brikster/Chatty/wiki/JSON-форматирование)**
+* **[Замены (replacements)](https://github.com/Brikster/Chatty/wiki/Замены-replacements)**
+* **[Модерирование](https://github.com/Brikster/Chatty/wiki/Модерирование)**
