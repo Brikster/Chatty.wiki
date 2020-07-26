@@ -3,8 +3,8 @@
 
 ***
 
-**[Главная](https://github.com/Brikster/Chatty/wiki/Главная)**
+**[Home](https://github.com/Brikster/Chatty/wiki/Home)**
 
-## Введение
-* **[Скачивание и установка](https://github.com/Brikster/Chatty/wiki/Скачивание-и-установка)**
-* **[Базовая настройка](https://github.com/Brikster/Chatty/wiki/Базовая-настройка)**
+## Introduction
+* **[Download and install](https://github.com/Brikster/Chatty/wiki/Download-and-install)**
+* **[Basic configuring](https://github.com/Brikster/Chatty/wiki/Basic-configuring)**
