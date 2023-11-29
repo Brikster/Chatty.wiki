@@ -5,12 +5,7 @@
 
 **[Главная](https://github.com/Brikster/Chatty/wiki/Главная)**
 
-## Введение
-* **[Скачивание и установка](https://github.com/Brikster/Chatty/wiki/Скачивание-и-установка)**
-* **[Базовая настройка](https://github.com/Brikster/Chatty/wiki/Базовая-настройка)**
-
-
-## Расширенная настройка
-* **[JSON-форматирование](https://github.com/Brikster/Chatty/wiki/JSON-форматирование)**
-* **[Замены (replacements)](https://github.com/Brikster/Chatty/wiki/Замены-replacements)**
-* **[Методы модерации](https://github.com/Brikster/Chatty/wiki/Методы_модерации)**
+* **[Инструкция по настройке](https://github.com/Brikster/Chatty/wiki/Инструкция-по-настройке)**
+* **[Команды и права](https://github.com/Brikster/Chatty/wiki/Команды-и-права)**
+* **[Особенности интеграции с PlaceholderAPI](https://github.com/Brikster/Chatty/wiki/Особенности-интеграции-с-PlaceholderAPI)**
+* **[Подписывание сообщений](https://github.com/Brikster/Chatty/wiki/Подписывание-сообщений)**
