@@ -7,5 +7,6 @@
 
 * **[Инструкция по настройке](https://github.com/Brikster/Chatty/wiki/Инструкция-по-настройке)**
 * **[Команды и права](https://github.com/Brikster/Chatty/wiki/Команды-и-права)**
+* **[Кросс-серверная настройка (BungeeCord, Velocity и прочее)](https://github.com/Brikster/Chatty/wiki/Кросс-серверная-настройка)**
 * **[Особенности интеграции с PlaceholderAPI](https://github.com/Brikster/Chatty/wiki/Особенности-интеграции-с-PlaceholderAPI)**
 * **[Подписывание сообщений](https://github.com/Brikster/Chatty/wiki/Подписывание-сообщений)**
